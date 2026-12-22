@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMÉA Barrier Repair Serum</title>
+<meta name="description" content="병풀추출물과 꿀, 바이옴 복합체를 담은 피부 장벽 케어 세럼, LUMÉA Barrier Repair Serum 30 ml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600&family=Source+Serif+4:opsz,wght@8..60,700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="assets/vendor/gsap.min.js" defer></script>
+<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="assets/vendor/ScrollSmoother.min.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div id="app" style="font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; color: #17291D; background: #FFFFFF; line-height: 1.65; font-size: 16px; word-break: keep-all; overflow-wrap: break-word">
+
+<header class="hdr" style="display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 16px clamp(24px, 4.5vw, 64px); background: linear-gradient(to bottom, rgba(5,16,9,.7), rgba(5,16,9,0))">
+<a href="#top" style="flex: 1 1 0; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 28px; line-height: 44px; color: #FFFFFF; text-decoration: none">Lumea</a>
+<nav class="nav" aria-label="주요 메뉴" style="display: flex; gap: clamp(20px, 2.6vw, 38px); font-size: 15px; font-weight: 500">
+<a href="#product" style="color: #FFFFFF; text-decoration: none; line-height: 44px">제품 소개</a>
+<a href="#texture" style="color: #FFFFFF; text-decoration: none; line-height: 44px">제형과 사용법</a>
+<a href="#ingredients" style="color: #FFFFFF; text-decoration: none; line-height: 44px">성분</a>
+<a href="#info" style="color: #FFFFFF; text-decoration: none; line-height: 44px">제품 정보</a>
+<a href="#faq" style="color: #FFFFFF; text-decoration: none; line-height: 44px">자주 묻는 질문</a>
+</nav>
+<div style="flex: 1 1 0; display: flex; justify-content: flex-end; gap: 4px">
+<button type="button" aria-label="검색" data-action="notReady" style="width: 44px; height: 44px; border: 0; background: transparent; color: #FFFFFF; cursor: pointer; padding: 11px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg></button>
+<button type="button" aria-label="내 계정" data-action="notReady" style="width: 44px; height: 44px; border: 0; background: transparent; color: #FFFFFF; cursor: pointer; padding: 11px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8" r="4"></circle><path d="M4 21c.6-4.6 3.8-7 8-7s7.400 2.400 8 7"></path></svg></button>
+<a href="#buy" aria-label="장바구니" style="position: relative; box-sizing: border-box; width: 44px; height: 44px; color: #FFFFFF; padding: 11px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M8.500 10V7a3.500 3.500 0 0 1 7 0v3"></path></svg><span style="position: absolute; top: 3px; right: 1px; min-width: 18px; height: 18px; box-sizing: border-box; padding: 0 4px; border-radius: 9px; background: #FFFFFF; color: #0A3420; font-size: 12px; line-height: 18px; font-weight: 600; text-align: center" data-bind="cart">0</span></a>
+</div>
+</header>
+
+<div id="smooth-wrapper">
+<div id="smooth-content">
+
+<div style="background: #0A3420; color: #FFFFFF; min-height: 40px; box-sizing: border-box; padding: 6px clamp(24px, 4.5vw, 64px); display: flex; align-items: center; justify-content: center; text-align: center; font-size: 14px">LUMÉA Barrier Repair Serum, 30 ml 38,000원</div>
+
+<section id="top" class="hero">
+<img class="himg" src="assets/hero-forest.jpg" alt="햇살이 드는 숲속 이끼 위에 놓인 LUMÉA Barrier Repair Serum과 그 뒤의 커다란 LUMÉA 글자">
+<div class="hcopy" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px; padding: 32px 24px 44px; color: #FFFFFF">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: clamp(36px, 3.6vw, 60px); line-height: 1.25; letter-spacing: -0.045em; font-weight: 800">장벽 케어,<br><span class="lite" style="font-weight: 200">가볍게</span> 시작하세요</h1>
+<p style="margin: 0; font-size: 17px">당기는 건 싫고, 무거운 것도 싫은 당신을 위한 세럼</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px; align-items: flex-start">
+<div>
+<p style="margin: 0; font-weight: 600; font-size: 17px">루메아 배리어 리페어 세럼</p>
+<p style="margin: 0; font-size: 15px">피부 장벽 케어 세럼, 30 ml</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px">
+<p style="margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em">38,000원</p>
+<a class="btnw" href="#buy" style="background: #FFFFFF; color: #0A3420; text-decoration: none; font-weight: 600; padding: 10px 36px; border-radius: 3px">구매하기</a>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="제품 영상" class="film-section">
+<div class="film-grid">
+<div data-rv="group" style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; color: #0A4A28; font-weight: 500">어떤 세럼인지, 가까이에서 먼저 보세요</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.42; letter-spacing: -0.03em">맑게 맺혀 흐르는 한 방울이<br>피부 위에 산뜻하게 머물러요</h2>
+<p style="margin: 0; color: #3F5446; font-size: 17px; text-wrap: balance">당기는 하루 끝에, 무거움은 덜어내고<br>병풀과 꿀의 촉촉함을 가볍게 전해요</p>
+</div>
+<div class="film-wrap" data-rv="one">
+<div class="film">
+<video id="film" src="assets/제품%20영상.mp4" width="1440" height="1920" muted loop playsinline preload="metadata" aria-label="세럼 방울이 LUMÉA 병을 따라 흐르고, 물 위에 놓인 병 전체가 보이는 영상"></video>
+<div class="film-ctrl">
+<button type="button" data-action="filmPlay" aria-label="영상 재생"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path class="i-off" d="M8 5v14l11-7z"></path><path class="i-on" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z"></path></svg></button>
+<button type="button" data-action="filmSound" aria-label="소리 켜기"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"></path><path class="i-off" d="m16 9.500 5 5m0-5-5 5"></path><path class="i-on" d="M15.500 9a4.500 4.500 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"></path></svg></button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="제품 특징" style="background: #EEF2EA; padding: 28px clamp(24px, 4.5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 20px 32px">
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#0C5A30" stroke-width="1.500" stroke-linejoin="round" style="flex: none"><path d="M3 6h26v20H3zM3 12.700h26M3 19.300h26M16 6v6.700M9 12.700v6.600M23 12.700v6.600M16 19.300V26"></path></svg><div style="line-height: 1.5"><p style="margin: 0; font-weight: 600">장벽 케어</p><p style="margin: 0; font-size: 14px; color: #3F5446">피부 장벽 케어 세럼</p></div></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#0C5A30" stroke-width="1.500" stroke-linejoin="round" stroke-linecap="round" style="flex: none"><path d="M16 3c5 6.500 9 10.800 9 16a9 9 0 0 1-18 0c0-5.200 4-9.500 9-16Z"></path><path d="M12 20a4.200 4.200 0 0 0 4 4"></path></svg><div style="line-height: 1.5"><p style="margin: 0; font-weight: 600">보습</p><p style="margin: 0; font-size: 14px; color: #3F5446">꿀과 바이옴 복합체를 함께</p></div></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#0C5A30" stroke-width="1.500" stroke-linejoin="round" stroke-linecap="round" style="flex: none"><path d="M5 27C7 13 15 5 27 4c0 11-6 19-17 19"></path><path d="M5 27c4-7 9-12 15-16"></path></svg><div style="line-height: 1.5"><p style="margin: 0; font-weight: 600">가벼운 사용감</p><p style="margin: 0; font-size: 14px; color: #3F5446">부담스러운 무게감은 덜고</p></div></div>
+<div style="display: flex; align-items: center; gap: 16px"><svg aria-hidden="true" viewBox="0 0 32 32" width="36" height="36" fill="none" stroke="#0C5A30" stroke-width="1.500" stroke-linejoin="round" style="flex: none"><path d="M14 2h4v6h-4zM11 8h10v5H11zM12 13c-3 1-5 3-5 7v9h18v-9c0-4-2-6-5-7"></path></svg><div style="line-height: 1.5"><p style="margin: 0; font-weight: 600">30 ml / 1.01 fl. oz.</p><p style="margin: 0; font-size: 14px; color: #3F5446">대한민국 제조</p></div></div>
+</div>
+</section>
+
+<section style="padding: clamp(76px, 8.7vw, 148px) clamp(24px, 4.5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<h2 data-rv="one" style="margin: 0; text-align: center; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">LUMÉA 둘러보기</h2>
+<div data-rv="group" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 20px">
+<a class="tile" href="#product" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/product-moss.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">제품 소개</span></a>
+<a class="tile" href="#barrier" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/skin-after.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover; object-position: 50% 40%"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">피부 장벽</span></a>
+<a class="tile" href="#texture" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/serum-drop.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover; object-position: 40% 50%"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">제형과 사용법</span></a>
+<a class="tile" href="#ingredients" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/product-honeycomb.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover; object-position: 92% 50%"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">주요 성분</span></a>
+<a class="tile" href="#info" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/product-label.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">제품 정보</span></a>
+<a class="tile" href="#buy" style="color: #17291D; text-decoration: none; background: #EEF2EA; display: flex; flex-direction: column"><span style="display: block; overflow: hidden"><img src="assets/product-linen.jpg" alt="" style="display: block; width: 100%; height: 200px; object-fit: cover; object-position: 50% 52%"></span><span style="padding: 13px 8px; text-align: center; font-weight: 600; font-size: 15px">구매하기</span></a>
+</div>
+</div>
+</section>
+
+<section style="padding: 0 clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<div data-rv="group" style="text-align: center; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">혹시 요즘, 이런 순간이 있나요?</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">세안하면 당기고, 듬뿍 바르면 답답하고</h2>
+<p style="margin: 0; color: #3F5446">건조해서 발랐는데, 이번엔 끈적임이 신경 쓰인 적 있나요?</p>
+</div>
+<div data-rv="group" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
+<div style="background: #EEF2EA; padding: 32px 28px 36px; text-align: center; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #0C5A30">세안 후</p><p style="margin: 0; font-size: 21px; line-height: 1.55; letter-spacing: -0.02em; text-wrap: balance">로션을 바르기 전부터<br>얼굴이 당겨요</p></div>
+<div style="background: #DFE8D8; padding: 32px 28px 36px; text-align: center; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #0A4A28">바른 직후</p><p style="margin: 0; font-size: 21px; line-height: 1.55; letter-spacing: -0.02em; text-wrap: balance">촉촉한 건 좋은데<br>무거운 느낌은 싫어요</p></div>
+<div style="background: #EEF2EA; padding: 32px 28px 36px; text-align: center; display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-weight: 600; color: #0C5A30">제품을 고를 때</p><p style="margin: 0; font-size: 21px; line-height: 1.55; letter-spacing: -0.02em; text-wrap: balance">장벽 케어 제품이 너무 많아 뭐가 다른지 모르겠어요</p></div>
+</div>
+</div>
+</section>
+
+<section id="barrier" style="background: #EEF2EA; padding: clamp(76px, 8.7vw, 148px) clamp(24px, 4.5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 40px 64px; align-items: center">
+<div class="ph" data-rv="photo"><img src="assets/skin-barrier.jpg" alt="벽돌담처럼 맞물린 투명한 연두색 각질 세포와 그 사이를 채운 밝은 지질을 가까이에서 본 연출 이미지" style="display: block; width: 100%; height: 408px; object-fit: cover"></div>
+<div data-rv="group" style="display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">이럴 때 자주 듣는 말, 피부 장벽. 정확히 무엇일까요?</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.5vw, 36px); line-height: 1.42; letter-spacing: -0.03em">피부 장벽은 수분을 지키는<br>가장 바깥층이에요</h2>
+<p style="margin: 0; font-size: 17px">각질 세포와 그 사이를 채운 지질이 벽돌담처럼 이어져 있어요</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 16px"><span aria-hidden="true" style="flex: none; width: 46px; height: 20px; margin-top: 3px; border-radius: 7px; background: #A9CFB6; border: 1px solid #4F9468; box-sizing: border-box"></span><p style="margin: 0"><strong style="font-weight: 600">벽돌은 각질 세포</strong><br>피부 가장 바깥에 층층이 놓여 있어요</p></div>
+<div style="display: flex; gap: 16px"><span aria-hidden="true" style="flex: none; width: 46px; height: 20px; margin-top: 3px; border-radius: 7px; background: #FFFFFF; border: 1px solid #A9BDAF; box-sizing: border-box"></span><p style="margin: 0"><strong style="font-weight: 600">벽돌 사이는 지질</strong><br>세포 사이를 메워 층을 이어 줘요</p></div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #3F5446; border-top: 1px solid #C6D1BF; padding-top: 18px">건조함의 원인은 계절, 생활 습관, 피부 상태 등 다양합니다. 불편함이 계속되면 전문가와 상담하세요. 이미지는 이해를 돕기 위해 연출했습니다.</p>
+</div>
+</div>
+</section>
+
+<section style="padding: clamp(76px, 8.7vw, 148px) clamp(24px, 4.5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<div data-rv="group" style="text-align: center; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">그럼 장벽 케어 제품은 무엇을 보고 고르면 좋을까요?</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">좋은 성분도, 손이 가야 쓰게 되니까</h2>
+<p style="margin: 0; color: #3F5446">장벽 케어 세럼을 고를 때 두 가지를 확인하세요</p>
+</div>
+<div class="criteria" data-rv="group" style="border-top: 1px solid #C6D1BF; border-bottom: 1px solid #C6D1BF">
+<div style="padding: 32px 24px; text-align: center"><h3 style="margin: 0; font-size: 56px; line-height: 1.3; letter-spacing: -0.05em; font-weight: 800; color: #0A3420">성분</h3><p style="margin: 0; font-size: 17px">장벽과 보습을 생각한 성분이 들었는가</p></div>
+<div style="padding: 32px 24px; text-align: center"><h3 style="margin: 0; font-size: 56px; line-height: 1.3; letter-spacing: -0.05em; font-weight: 800; color: #0A3420">사용감</h3><p style="margin: 0; font-size: 17px">부담 없이 바를 수 있는가</p></div>
+</div>
+<p style="margin: -12px 0 0; text-align: center; font-size: 14px; color: #3F5446">이 기준은 LUMÉA가 제안하는 기준입니다.</p>
+</div>
+</section>
+
+<section id="product" style="padding: 0 clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; min-height: 540px; margin: 0 auto; position: relative; overflow: hidden; background: #D7E1CE; display: flex; flex-wrap: wrap; align-items: center">
+<img class="bimg bright" src="assets/product-front-back.webp" alt="LUMÉA Barrier Repair Serum의 앞면과 뒷면" style="object-fit: contain; object-position: 50% 50%">
+<div class="btext" data-rv="group" style="display: flex; flex-direction: column; gap: 18px; align-items: flex-start">
+<p style="margin: 0; color: #0A4A28; font-weight: 500">두 가지를 하나에 담았습니다</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(28px, 2.9vw, 42px); line-height: 1.38; letter-spacing: -0.035em; color: #0A3420">장벽 케어에 집중하고,<br>사용감은 가볍게</h2>
+<p style="margin: 0; font-size: 17px; max-width: 24em">병풀추출물과 꿀, 바이옴 복합체를 담은 LUMÉA Barrier Repair Serum</p>
+<a class="btn" href="#ingredients" style="background: #0A3420; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 10px 32px; border-radius: 3px; margin-top: 6px">성분 살펴보기</a>
+</div>
+</div>
+</section>
+
+<section id="texture" style="background: #A9B89F; position: relative; overflow: hidden">
+<img class="timg" src="assets/texture-dropper.jpg" alt="스포이드 끝에서 투명한 세럼이 볼 위로 떨어지는 모습" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 0">
+<div class="tcopy" data-rv="group" style="display: flex; flex-direction: column; gap: 14px; padding: 36px 24px 44px">
+<p style="margin: 0; font-weight: 500">얼마나 가벼운지, 눈으로 확인하세요</p>
+<h2 style="margin: 0; font-size: clamp(36px, 4.1vw, 72px); line-height: 1.24; letter-spacing: -0.045em; font-weight: 800; color: #0A3420">바르는 순간,<br><span class="lite" style="font-weight: 200">가볍게</span></h2>
+<p style="margin: 0; font-size: 17px">부담스러운 무게감은 덜고,<br>장벽 케어는 그대로</p>
+</div>
+</section>
+
+<section aria-label="사용법" style="padding: 20px clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px">
+<figure style="margin: 0"><div class="ph" data-rv="photo"><img src="assets/apply-fingertip.jpg" alt="볼에 떨어진 세럼을 손끝으로 펴는 모습" style="display: block; width: 100%; height: 340px; object-fit: cover; object-position: 50% 30%"></div><figcaption style="padding-top: 14px; text-align: center; font-weight: 600">손끝을 따라 펴지고</figcaption></figure>
+<figure style="margin: 0"><div class="ph" data-rv="photo"><img src="assets/skin-after.jpg" alt="세럼을 바른 뒤 윤기가 도는 볼" style="display: block; width: 100%; height: 340px; object-fit: cover; object-position: 50% 50%"></div><figcaption style="padding-top: 14px; text-align: center; font-weight: 600">바른 뒤의 피부</figcaption></figure>
+<div data-rv="one" style="background: #EEF2EA; box-sizing: border-box; height: 340px; padding: 32px 28px; display: flex; flex-direction: column; justify-content: space-between">
+<h3 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-size: 26px; font-weight: 600; letter-spacing: -0.03em">사용법</h3>
+<dl style="margin: 0">
+<div style="padding: 14px 0; border-top: 1px solid #C6D1BF; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">사용 순서</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 14px 0; border-top: 1px solid #C6D1BF; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">1회 사용량</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 14px 0 0; border-top: 1px solid #C6D1BF; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">하루 사용 횟수</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section id="ingredients" style="padding: 0 clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<div data-rv="group" style="text-align: center; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">가벼운 세럼 안에는 무엇이 들었을까요?</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">장벽과 보습을 생각한 세 가지 성분</h2>
+<p style="margin: 0; color: #3F5446">이름은 익숙하지만 역할은 헷갈렸던 성분, 한 줄로 알려드릴게요</p>
+</div>
+<div data-rv="group" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(215px, 100%), 1fr)); gap: 20px">
+<div class="card" style="border: 1px solid #DCE3D8; display: flex; flex-direction: column"><div class="ph"><img src="assets/ingredient-centella.jpg" alt="물방울이 맺힌 병풀 잎" style="display: block; width: 100%; height: 240px; object-fit: cover"></div><div style="padding: 22px 20px 26px; text-align: center; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 20px; font-weight: 600">병풀추출물</h3><p style="margin: 0; font-size: 15px">센텔라라고도 불리는 식물, 병풀에서 얻은 추출물</p><p style="margin: 0; font-size: 14px; color: #3F5446">함량 [자료 필요]</p></div></div>
+<div class="card" style="border: 1px solid #DCE3D8; display: flex; flex-direction: column"><div class="ph"><img src="assets/ingredient-honey.jpg" alt="꿀이 흐르는 벌집" style="display: block; width: 100%; height: 240px; object-fit: cover"></div><div style="padding: 22px 20px 26px; text-align: center; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 20px; font-weight: 600">꿀</h3><p style="margin: 0; font-size: 15px">보습을 위해 화장품에 쓰이는 성분</p><p style="margin: 0; font-size: 14px; color: #3F5446">함량 [자료 필요]</p></div></div>
+<div class="card" style="border: 1px solid #DCE3D8; display: flex; flex-direction: column"><div class="ph"><img src="assets/serum-drop.jpg" alt="스포이드 끝에 맺힌 투명한 세럼 방울" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 30% 60%"></div><div style="padding: 22px 20px 26px; text-align: center; display: flex; flex-direction: column; gap: 6px"><h3 style="margin: 0; font-size: 20px; font-weight: 600">바이옴 복합체</h3><p style="margin: 0; font-size: 15px">구성 성분 [자료 필요]</p><p style="margin: 0; font-size: 14px; color: #3F5446">함량 [자료 필요]</p></div></div>
+<div class="card" style="border: 1px solid #DCE3D8; display: flex; flex-direction: column"><div class="ph"><img src="assets/product-dew.jpg" alt="물방울이 맺힌 초록색 세럼 병" style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: 50% 60%"></div><div style="padding: 22px 20px 26px; text-align: center; display: flex; flex-direction: column; gap: 10px"><h3 style="margin: 0; font-size: 20px; font-weight: 600">전성분</h3>
+<details><summary class="btn" style="cursor: pointer; background: #0A3420; color: #FFFFFF; font-weight: 600; font-size: 15px; padding: 10px 24px; border-radius: 3px">전성분 보기</summary><p style="margin: 10px 0 0; font-size: 15px">[자료 필요]</p></details></div></div>
+</div>
+<p style="margin: -12px 0 0; text-align: center; font-size: 14px; color: #3F5446">성분의 일반적인 특성이며, 제품의 효과를 뜻하지 않습니다.</p>
+</div>
+</section>
+
+<section id="info" style="padding: 0 clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<div data-rv="group" style="text-align: center; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">구매 전에 궁금한 점, 더 확인하세요</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">궁금한 건, 사기 전에 확인하세요</h2>
+<p style="margin: 0; color: #3F5446">만든 곳부터 주의사항까지 한곳에 모았어요</p>
+</div>
+<dl data-rv="group" style="margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 0 64px">
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">제조업자</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">책임판매업자</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">제조국</dt><dd style="margin: 0">대한민국</dd></div>
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">사용기한</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">사용할 때의 주의사항</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="padding: 13px 0; border-top: 1px solid #D5DED0; display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">피부 자극 테스트</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+</dl>
+</div>
+</section>
+
+<section id="faq" style="padding: 0 clamp(24px, 4.5vw, 64px) clamp(76px, 8.7vw, 148px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: clamp(36px, 3.5vw, 56px)">
+<h2 data-rv="one" style="margin: 0; text-align: center; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(26px, 2.3vw, 34px); line-height: 1.4; letter-spacing: -0.03em">자주 묻는 질문</h2>
+<div data-rv="group" style="width: 100%; border-bottom: 1px solid #D5DED0">
+<details open style="border-top: 1px solid #D5DED0"><summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; font-weight: 600">어떤 제품인가요?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; font-weight: 200">+</span></summary><p style="margin: 0; padding: 0 40px 18px 0">병풀추출물과 꿀, 바이옴 복합체를 담은 피부 장벽 케어 세럼입니다.</p></details>
+<details style="border-top: 1px solid #D5DED0"><summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; font-weight: 600">끈적이지 않나요?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; font-weight: 200">+</span></summary><p style="margin: 0; padding: 0 40px 18px 0">가벼운 사용감의 세럼입니다. 느낌은 개인에 따라 다를 수 있습니다.</p></details>
+<details style="border-top: 1px solid #D5DED0"><summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; font-weight: 600">민감한 피부에도 쓸 수 있나요?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; font-weight: 200">+</span></summary><p style="margin: 0; padding: 0 40px 18px 0">[자료 필요] 자극 테스트와 주의사항을 확인한 뒤 작성</p></details>
+<details style="border-top: 1px solid #D5DED0"><summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; font-weight: 600">언제, 어떻게 바르나요?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; font-weight: 200">+</span></summary><p style="margin: 0; padding: 0 40px 18px 0">[자료 필요] 공식 사용법을 받은 뒤 작성</p></details>
+<details style="border-top: 1px solid #D5DED0"><summary style="cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; font-weight: 600">피부에 맞지 않으면 반품할 수 있나요?<span class="plus" aria-hidden="true" style="font-size: 26px; line-height: 1; font-weight: 200">+</span></summary><p style="margin: 0; padding: 0 40px 18px 0">[자료 필요] 반품 정책을 정한 뒤 작성</p></details>
+</div>
+<div style="border: 1px dashed #6B8073; padding: 32px 24px; text-align: center"><h3 style="margin: 0; font-size: 18px; font-weight: 600">후기 영역</h3><p style="margin: 4px 0 0">아직 등록된 후기가 없어요. 첫 후기를 남겨 주세요.</p></div>
+</div>
+</section>
+
+<section id="buy" style="background: #EEF2EA; padding: clamp(76px, 8.7vw, 148px) clamp(24px, 4.5vw, 64px)">
+<div data-rv="one" style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); background: #FFFFFF">
+<img src="assets/product-linen.jpg" alt="햇살이 드는 린넨 위에 놓인 LUMÉA 세럼 두 병" style="display: block; width: 100%; height: 100%; min-height: 360px; max-height: 570px; object-fit: cover; object-position: 50% 48%">
+<div style="padding: clamp(28px, 3.6vw, 52px); display: flex; flex-direction: column; justify-content: center; gap: 22px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; color: #0C5A30; font-weight: 500">확인했다면, 이제 가볍게 시작해 볼까요?</p>
+<h2 style="margin: 0; font-family: 'Noto Serif KR', 'Nanum Myeongjo', serif; font-weight: 600; font-size: clamp(28px, 2.6vw, 38px); line-height: 1.38; letter-spacing: -0.035em">오늘부터 가볍게, 장벽 케어</h2>
+<p style="margin: 0; font-size: 17px">LUMÉA Barrier Repair Serum 38,000원</p>
+</div>
+<dl style="margin: 0; border-top: 1px solid #DCE3D8; border-bottom: 1px solid #DCE3D8; padding: 16px 0; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">용량</dt><dd style="margin: 0">30 ml / 1.01 fl. oz.</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">배송비</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">도착 예정일</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+<div style="display: flex; justify-content: space-between; gap: 16px"><dt style="font-weight: 600">교환·반품 조건</dt><dd style="margin: 0; color: #3F5446">[자료 필요]</dd></div>
+</dl>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px">
+<div style="display: flex; align-items: center; border: 1px solid #6B8073; border-radius: 3px">
+<button type="button" aria-label="수량 줄이기" data-action="minus" style="width: 44px; height: 44px; border: 0; background: transparent; color: #17291D; font-size: 22px; font-family: inherit; cursor: pointer">−</button>
+<span aria-live="polite" style="min-width: 32px; text-align: center; font-weight: 600" data-bind="qty">1</span>
+<button type="button" aria-label="수량 늘리기" data-action="plus" style="width: 44px; height: 44px; border: 0; background: transparent; color: #17291D; font-size: 22px; font-family: inherit; cursor: pointer">+</button>
+</div>
+<p style="margin: 0; font-size: 32px; line-height: 1.2; font-weight: 600; letter-spacing: -0.03em"><span data-bind="total">38,000</span>원</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button class="btnw" type="button" data-action="addCart" style="flex: 1 1 160px; min-height: 54px; border: 1px solid #0A3420; border-radius: 3px; background: #FFFFFF; color: #0A3420; font-family: inherit; font-weight: 600; font-size: 17px; cursor: pointer">장바구니 담기</button>
+<button class="btn" type="button" data-action="notReady" style="flex: 1 1 160px; min-height: 54px; border: 0; border-radius: 3px; background: #0A3420; color: #FFFFFF; font-family: inherit; font-weight: 600; font-size: 17px; cursor: pointer">구매하기</button>
+</div>
+</div>
+</div>
+</section>
+
+<footer style="background: #DFE8D8; padding: 64px clamp(24px, 4.5vw, 64px) 48px">
+<div style="max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 36px 64px">
+<div>
+<h2 style="margin: 0 0 10px; font-size: 16px; font-weight: 600">구매 안내</h2>
+<p style="margin: 0; font-size: 15px">배송 [자료 필요]<br>교환·반품 [자료 필요]<br>고객 문의 [자료 필요]</p>
+</div>
+<nav aria-label="하단 메뉴">
+<h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 600">바로가기</h2>
+<div style="display: grid; grid-template-columns: 1fr 1fr; font-size: 15px">
+<a href="#product" style="color: #17291D; text-decoration: none; line-height: 44px">제품 소개</a><a href="#texture" style="color: #17291D; text-decoration: none; line-height: 44px">제형과 사용법</a>
+<a href="#ingredients" style="color: #17291D; text-decoration: none; line-height: 44px">성분</a><a href="#info" style="color: #17291D; text-decoration: none; line-height: 44px">제품 정보</a>
+</div>
+</nav>
+<div>
+<p style="margin: 0 0 6px; font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; font-size: 28px; line-height: 1.2; color: #0A3420">Lumea</p>
+<p style="margin: 0; font-size: 15px">장벽 케어에 집중하고, 사용감은 가볍게.<br>루메아 배리어 리페어 세럼</p>
+</div>
+</div>
+</footer>
+
+</div>
+</div>
+
+<div class="bar" style="background: #FFFFFF; border-top: 1px solid #C6D1BF">
+<p id="notice" role="status" hidden style="margin: 0; background: #0A3420; color: #FFFFFF; text-align: center; font-size: 15px; padding: 9px 24px"></p>
+<div style="padding: 10px clamp(24px, 4.5vw, 64px)">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 18px; line-height: 1.4"><span style="font-weight: 600">LUMÉA <span class="barname">Barrier Repair Serum</span></span><span style="font-size: 19px; font-weight: 600">38,000원</span></div>
+<a class="btn" href="#buy" style="flex: none; background: #0A3420; color: #FFFFFF; text-decoration: none; font-weight: 600; padding: 9px 32px; border-radius: 3px">구매하기</a>
+</div>
+</div>
+</div>
+
+</div>
+</body>
+</html>

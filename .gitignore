@@ -1,0 +1,17 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Local settings / secrets
+.env
+.env.*
+.claude/settings.local.json
+
+# Dependencies / logs
+node_modules/
+*.log
